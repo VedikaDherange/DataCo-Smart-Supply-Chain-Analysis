@@ -176,3 +176,13 @@ The project uses the publicly available DataCo Smart Supply Chain Dataset.
 This project demonstrates how business data can be transformed into actionable insights to identify operational challenges, evaluate business performance and support informed decision-making.
 
 It provides practical exposure to supply chain analytics, database management, business intelligence and process improvement through a structured, end-to-end analytical approach.
+
+## 👩‍💻 Author
+
+**Vedika Dherange**
+
+Computer Engineering Student | Aspiring Business Systems Analyst | Data Analytics Enthusiast
+
+- **GitHub:** [VedikaDherange](https://github.com/VedikaDherange)
+
+Feel free to connect with me or explore my other projects!
