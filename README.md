@@ -1,104 +1,178 @@
-# 🚚 **DataCo Smart Supply Chain Analysis (SQL + Power BI)**
+# 📦 DataCo Smart Supply Chain Analysis
+### Business Process Analysis | SQL | Power BI | Business Intelligence
 
-## 🧠 Summary
-A complete end-to-end analytics project using SQL and Power BI to optimize supply chain performance.
-This case study explores profitability, logistics delays, discount impact and customer behavior across 180K+ sales records.
+## 📌 Project Overview
 
-## 🔍 Key Objectives
-- Clean & model raw sales data into a star/snowflake schema using SQL (BigQuery)
-- Perform data exploration to uncover insights on sales, shipping and customer behavior
-- Build interactive Power BI dashboards to visualize KPIs and trends
-- Generate actionable business recommendations through data storytelling
+DataCo Smart Supply Chain Analysis is an end-to-end business analytics project focused on understanding supply chain operations, identifying operational inefficiencies, and improving business decision-making through data analysis.
 
-## 🛠 Tools Used
-- **`SQL`** _(Google BigQuery)_
-- **`Power BI`** _(6-page Dashboard)_
-- **`dbdiagram.io`** _(Schema Design)_
-- **`Jupyter Notebook`** _(Exploratory Analysis & Documentation)_
-- **`GitHub`** _(Project Versioning & Publication)_
+Using the DataCo Smart Supply Chain dataset containing approximately 180K+ order records, this project examines how customer orders, shipping operations, product performance, customer behaviour, and profitability are connected.
 
-## 🗃️ Dataset
-- 📦 **`Source:`**
-  
-  - [DataCo Smart Supply Chain Dataset](https://data.mendeley.com/datasets/8gx2fvg2k6/5)
-  - [DataCo Smart Supply Chain Dataset on Kaggle](https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis)
-  
-- 🛍️ **`Data:`**
-  
-  - ~18K customers
-  - ~180K orders
-  - 3 years of data
-  - Products acrosse 50+ categories
+The project uses SQL for data cleaning, transformation and analysis, and Power BI to develop interactive dashboards that convert business data into meaningful insights and actionable recommendations.
 
-## 📁 Folder Structure
-**├── 📊 dashboard/**  
-- _Power BI dashboard & screenshots of report pages_
+**Business Objective:** Identify problems affecting delivery performance, operational efficiency and profitability, and recommend data-driven improvements.
 
-**├── 📂 data/**  
-- _Cleaned & Raw dataset_
+## 🎯 Business Problems Addressed
 
-**├── 📓 notebooks/**  
-- _Jupyter Notebooks with SQL & Power BI logic and insights_
+The analysis focuses on the following business challenges:
 
-**├── 🧩 schema/**  
-- _Schema screenshots_
+- **Delivery Delays:** Identify late deliveries and evaluate shipping performance across different shipping modes and regions.
+- **Profitability Issues:** Understand why certain products and orders generate losses despite high sales.
+- **Discount Impact:** Analyse how product discounts affect revenue and profit margins.
+- **Customer Behaviour:** Examine customer segments, purchasing patterns and customer contribution to revenue.
+- **Regional Performance:** Compare supply chain efficiency and profitability across different geographical markets.
 
-**└── 📄 README.md/**  
-- _You're here!_
+## 🛠️ Technology Stack
 
-## 📈 Report Highlights
-A 6-page Power BI report with actionable supply chain insights such as:
+| Technology | Purpose |
+|---|---|
+| SQL (Google BigQuery) | Data cleaning, transformation and business analysis |
+| Power BI | Interactive dashboards and business reporting |
+| DAX | KPI calculations and business metrics |
+| Python | Supporting data cleaning and documentation |
+| Jupyter Notebook | SQL analysis and documentation |
+| dbdiagram.io | Database schema design |
+| Git & GitHub | Project version control |
 
-1. **`Overview:`**  
-KPIs, revenue trends, best-selling categories
-  
-2. **`Time Intelligence:`**  
-Seasonality, YoY growth, shipping performance
-  
-3. **`Customer & Product:`**  
-Top customers, bundled purchases, segment behavior
-  
-4. **`Logistics:`**  
-Late Deliveries by shipping mode, region, category
-  
-5. **`Profitability:`**  
-Discounts, profit margin, negative-profit orders
-  
-6. **`Action Radar:`**  
-Summary page with strategic calls-to-action
+## 🔄 Project Workflow
 
-## 💡 Key Insights
-- 🛑 **54.82%** or orders are late — but average delay is low **(~0.57 days)**
-- 💰 Top 10 customers contribute just **0.25%** of total revenue → retention opportunity
-- 🎯 Products with **high discounts** and **low profit** are hurting profitability
-- 🧭 Regions like Pacific Asia have  slight higher delay rates and lower margins
-- 📉 The Computers category has high revenue but is consistently unprofitable
+The project follows a structured data analytics workflow:
 
-## 🧭 Recommendations
-- Improve delivery reliability _(First Class shipping → highest delay rate)_
-- Review discounting strategies on loss-making products
-- Expand strong product lines _(e.g. Fishing)_ and bundled sales strategies
-- Focus marketing on moderate-growth regions _(Europe, Australia)_
+1. **Data Collection:** Obtained the DataCo Smart Supply Chain dataset containing order, customer, product, shipping and financial information.
 
----
+2. **Data Cleaning:** Imported the dataset into Google BigQuery, standardized column names, handled formatting inconsistencies and created a cleaned SQL view.
 
-## 📌 Project Files
-- 📊 [Dashboard Files](https://github.com/brunopata/DataCo-Supply-Chain/tree/main/dashboard) _(pbix, pdf & pages)_  
-- 📁 [Clean & Raw Data](https://github.com/brunopata/DataCo-Supply-Chain/tree/main/data) _(compressed folders)_  
-- 📓 [Notebooks](https://github.com/brunopata/DataCo-Supply-Chain/tree/main/notebooks) _(SQL & Power BI)_  
-- 🧩 [Table Schema Design](https://github.com/brunopata/DataCo-Supply-Chain/tree/main/schema)
+3. **Data Modelling:** Designed a Snowflake Schema consisting of a central fact table and related dimension tables to organize business data and support analysis.
 
-## 📬 Contact
-Contact with me on:  
-  
-📍 [LinkedIn - Bruno Silva](https://www.linkedin.com/in/brunosilva1297/)  
-📍 [Kaggle - Bruno Silva](https://www.kaggle.com/patinhas)  
+4. **SQL Analysis:** Used SQL queries, joins, aggregations and business metrics to investigate delivery performance, profitability, customer behaviour and regional trends.
 
-Reach out to collaborate!
+5. **Dashboard Development:** Connected the analytical data to Power BI and created interactive reports using visualizations, filters, KPIs and DAX measures.
 
-## ✅ Related Projects
-> 📎 [Adventure Works SQL Analysis](https://github.com/brunopata/AdventureWorks-SQL-Analysis) - Investigate sales using Google BigQuery and SQL to drive business decisions.
+6. **Business Insights:** Interpreted the findings, identified operational problems and proposed recommendations for improving business performance.
 
-> 📎 [HR Employee Attrition Analysis](https://github.com/brunopata/HR-Attrition-Analysis-PowerBI) - Discover attrition drivers and satisfaction trends in HR data.
+## 🗄️ Database Design
 
-> 📎 [Superstore Sales Analysis](https://github.com/brunopata/Superstore-Sales-Analysis) - Analyze sales performance, customer behavior and shipping efficiency.
+A Snowflake Schema was designed to organize transactional and descriptive business data.
+
+**Fact Table:**
+- `fact_orders` – Contains order-level transactional information, quantities, revenue, discounts, profit and shipping details.
+
+**Dimension Tables:**
+- `dim_customer` – Customer details and segmentation.
+- `dim_product` – Product information and pricing.
+- `dim_category` – Product categories and departments.
+- `dim_shipping` – Shipping methods and delivery performance.
+- `dim_order_location` – Geographic and regional information.
+- `dim_date` – Order and shipping date information.
+
+This structure supports organized reporting and analysis across different business dimensions.
+
+## 📊 Power BI Dashboard
+
+The project includes a six-page interactive Power BI dashboard.
+
+### 1. Business Overview
+- Total revenue, profit and order performance.
+- Revenue trends and best-performing categories.
+- Overall business performance indicators.
+
+### 2. Time Intelligence
+- Monthly and yearly sales trends.
+- Year-over-year growth.
+- Shipping and delivery performance over time.
+
+### 3. Customer & Product Analysis
+- Customer segmentation and purchasing behaviour.
+- Top customers and product performance.
+- Product combinations and bundled purchasing patterns.
+
+### 4. Logistics & Delivery Analysis
+- Late delivery rates across shipping modes.
+- Delivery performance by region and category.
+- Identification of shipping-related inefficiencies.
+
+### 5. Profitability Analysis
+- Revenue and profit margin analysis.
+- Discount impact on profitability.
+- Identification of negative-profit orders and products.
+
+### 6. Executive Summary & Action Radar
+- Consolidated business performance indicators.
+- Key operational and profitability concerns.
+- Strategic recommendations and improvement opportunities.
+
+## 💡 Key Business Insights
+
+The analysis revealed several important findings:
+
+| Area | Finding |
+|---|---|
+| Delivery Performance | Approximately 54.82% of orders were marked as late. |
+| Shipping | First Class shipping showed particularly high delivery delays. |
+| Revenue | The business generated approximately $33 million in revenue. |
+| Profitability | Approximately 14,000 orders recorded negative profit. |
+| Product Performance | Computers frequently appeared among loss-making orders. |
+| Customer Behaviour | The top 10 customers contributed approximately 0.25% of total revenue. |
+| Regional Performance | Some markets, including Pacific Asia and Europe, showed delivery and profitability challenges. |
+
+## 🚀 Business Recommendations
+
+Based on the findings, the following improvements were identified:
+
+1. **Improve Delivery Reliability:** Review First Class shipping performance and align delivery commitments with actual operational capabilities.
+
+2. **Optimize Discount Strategies:** Review discounting practices for products generating negative profit and establish better pricing controls.
+
+3. **Improve Product Profitability:** Investigate loss-making product categories and strengthen strategies around consistently profitable products.
+
+4. **Strengthen Customer Retention:** Use customer purchasing patterns to identify opportunities for targeted marketing and retention strategies.
+
+5. **Improve Regional Operations:** Investigate markets experiencing delivery delays and lower margins to identify opportunities for process improvement.
+
+## 📁 Project Structure
+
+```text
+DataCo-Supply-Chain/
+│
+├── dashboard/
+│   ├── DataCo Supply Chain Power BI.pbix
+│   ├── DataCo Supply Chain Power BI.pdf
+│   └── pages/
+│
+├── data/
+│   ├── raw_data/
+│   └── clean_data/
+│
+├── notebooks/
+│   ├── DataCo Supply Chain SQL Notebook.ipynb
+│   └── DataCo Supply Chain Power BI Notebook.ipynb
+│
+├── schema/
+│   └── DataCo Supply Chain Schema.pdf
+│
+└── README.md
+```
+
+## 📂 Dataset Source
+
+The project uses the publicly available DataCo Smart Supply Chain Dataset.
+
+- [DataCo Dataset – Mendeley Data](https://data.mendeley.com/datasets/8gx2fvg2k6/5)
+- [DataCo Dataset – Kaggle](https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis)
+
+## 🎓 Skills Demonstrated
+
+- Business Process and Supply Chain Analysis
+- Data Cleaning and Transformation
+- SQL Querying and Data Analysis
+- Database Design and Data Modelling
+- KPI Development and Performance Monitoring
+- Power BI Dashboard Development
+- Business Problem Identification
+- Data-Driven Decision Making
+- Analytical Thinking and Business Recommendations
+
+## 📌 Project Outcome
+
+This project demonstrates how business data can be transformed into actionable insights to identify operational challenges, evaluate business performance and support informed decision-making.
+
+It provides practical exposure to supply chain analytics, database management, business intelligence and process improvement through a structured, end-to-end analytical approach.
